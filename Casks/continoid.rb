@@ -1,6 +1,6 @@
 cask "continoid" do
-  version "1.0.1"
-  sha256 "263ddeadbe4123b364cb92393ce2c7851975e4c0438213a38c944737497cab42"
+  version "1.0.2"
+  sha256 "b5f63a7f8ff8fdd76fe576b6077d09694e017be12eb6c431ff246b8e749dfe25"
 
   url "https://github.com/continoid/continoid/releases/download/v#{version}/Continoid-#{version}-macOS.dmg"
   name "Continoid"
