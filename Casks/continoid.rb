@@ -7,8 +7,8 @@ cask "continoid" do
     auto_updates true
   end
   on_intel do
-    version "1.0.4"
-    sha256 "56fff1d31239e0712627c6d1b83c0da7e0936d4e86e63509f7b9731d54d2e0f9"
+    version "1.0.5"
+    sha256 "c8a9302e0d105c9f7006c5f83e024d90ae1df85d39e54e6cf64beb1370ee61e5"
 
     url "https://github.com/continoid/continoid/releases/download/v#{version}/Continoid-#{version}-macOS-x86_64.dmg"
   end
