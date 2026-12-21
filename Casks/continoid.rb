@@ -1,7 +1,7 @@
 cask "continoid" do
   on_arm do
-    version "1.0.4"
-    sha256 "62f0d00220853dc777d9abd1b96248d03adcc152c4b539f82b83231c67bcf83a"
+    version "1.0.5"
+    sha256 "f8b392b123b4f1105c22be93befc754cb546af345548ef3971d9bf42c1bfe2f7"
 
     url "https://github.com/continoid/continoid/releases/download/v#{version}/Continoid-#{version}-macOS.dmg"
     auto_updates true
